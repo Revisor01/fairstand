@@ -21,6 +21,7 @@ und sind daher gröber gefasst als künftige Einträge.
 
 - Die Start-PIN des ersten Ladens steht nicht mehr im Quelltext. Wer Fairstand selbst betreibt, legt sie beim ersten Start über eine Einstellung fest.
 - Abhängigkeiten von Server und Kasse auf Fassungen ohne bekannte Sicherheitslücken angehoben, soweit das ohne neue Hauptversion geht, darunter der Mailversand.
+- Weitere Sicherheitslücken in Bausteinen von Server und Kasse geschlossen, darunter eine, über die sich der Server von außen hätte überlasten lassen.
 
 ### Sonstiges
 - Nach einem Update meldet der Server seinen Stand, damit das Ausrollen erst als fertig gilt, wenn die neue Fassung läuft.
